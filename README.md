@@ -1,6 +1,6 @@
 # dslr
 
-dslr is a small data science project written in Python. It takes a dataset of Hogwarts students, each with a set of course scores, and tries to guess which Hogwarts house each student belongs to.
+dslr is a data science project written in Python. It takes a dataset of Hogwarts students, each with a set of course scores, and tries to guess which Hogwarts house each student belongs to.
 
 The project is split into two parts:
 
